@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Macro Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💪 Macro Tracker</h1>
+            <p class="date" id="currentDate"></p>
+        </header>
+
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-label">Protein</div>
+                <div class="stat-value" id="totalProtein">0g</div>
+                <div class="stat-goal">/140g</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Calories</div>
+                <div class="stat-value" id="totalCalories">0</div>
+                <div class="stat-goal">/2000 cal</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="resetBtn" class="btn btn-danger">Reset Today</button>
+            <button id="exportBtn" class="btn btn-success">Export History</button>
+        </div>
+
+        <main>
+            <h2>Foods for Today</h2>
+            <div id="foodList" class="food-list">
+                <!-- Foods will be loaded here -->
+            </div>
+        </main>
+
+        <section class="history-section">
+            <h2>Daily History</h2>
+            <div id="historyList" class="history-list">
+                <!-- History will be loaded here -->
+            </div>
+        </section>
+
+        <section class="add-food-section">
+            <h2>Add Custom Food</h2>
+            <form id="addFoodForm">
+                <input type="text" id="foodName" placeholder="Food name" required>
+                <input type="number" id="foodProtein" placeholder="Protein (g)" required>
+                <input type="number" id="foodCalories" placeholder="Calories" required>
+                <button type="submit" class="btn btn-primary">Add Food</button>
+            </form>
+        </section>
+    </div>
+
+    <script src="foods.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
